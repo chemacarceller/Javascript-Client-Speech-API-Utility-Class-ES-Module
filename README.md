@@ -1,1 +1,1 @@
-# Javascript-SpeechAPI-Utility-Class-ES-Module
+# Javascript-Speech-API-Utility-Class-ES-Module
