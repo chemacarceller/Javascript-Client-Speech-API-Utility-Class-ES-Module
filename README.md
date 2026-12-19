@@ -183,10 +183,13 @@ sequenceDiagram
 
 
 
-==============================================================================================================
+
+===========================================================================================
 
 
 
+
+---
 # `SpeechAgent` — Cliente JavaScript de Reconocimiento y Síntesis de Voz (Web Speech API)
 
 `SpeechAgent` es una clase cliente en JavaScript (ES6+) que encapsula las APIs nativas del navegador **Web Speech API** (`SpeechRecognition` y `SpeechSynthesis`) para dotar a aplicaciones web de capacidades bidireccionales de voz: conversión de voz a texto (*Speech-to-Text* / STT) con comandos de dictado por voz en tiempo real y lectura de texto en voz alta (*Text-to-Speech* / TTS) mediante una cola secuencial FIFO.
